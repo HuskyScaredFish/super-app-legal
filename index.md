@@ -116,7 +116,7 @@ If you use the optional family expenses feature, other members of your family gr
 - **Expense data** — retained until you manually delete individual expenses or delete your account
 - **Upon account deletion** — all your data (account information, expenses, preferences) is permanently deleted from both the server and your device
 
-We do not retain your data after account deletion.
+After account deletion all personal data is deleted from active systems. Residual data in encrypted backups, if any, is automatically removed within a short retention period.
 
 ## 8. Your Rights Under GDPR
 
